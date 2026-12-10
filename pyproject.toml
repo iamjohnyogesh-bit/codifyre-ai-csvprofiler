@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvprofiler"
+version = "1.0.0"
+description = "Zero-dependency CSV data-quality profiler with a self-contained dark/light HTML dashboard"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["csv", "data-quality", "profiling", "report", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+csvprofiler = "csvprofiler.cli:main"
+
+[tool.setuptools]
+packages = ["csvprofiler"]

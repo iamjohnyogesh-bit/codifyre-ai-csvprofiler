@@ -1,0 +1,11 @@
+# csvprofiler has no third-party dependencies.
+#
+# It runs on the Python 3.9+ standard library alone, so this file is
+# intentionally empty apart from these notes. Install nothing:
+#
+#     python -m csvprofiler profile examples/orders_raw.csv --out report.html
+#
+# If you prefer a console script, install the project itself:
+#
+#     pip install -e .
+#     csvprofiler profile examples/orders_raw.csv --out report.html

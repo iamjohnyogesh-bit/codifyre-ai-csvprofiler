@@ -1,0 +1,43 @@
+order_id,customer_name,email,country,opened_date,amount,quantity,status,notes
+1001,Ada Sharma ,ada.sharma@example.com,IN,2026-01-05,2450.00,2,paid,
+1002,Ravi Kumar,ravi.k@example.com,IN,2026-01-06,780.50,1,paid,
+1003,Meera Iyer,meera@example.com,IN,2026-01-07,12999.00,1,paid,express shipping
+1004,John Smith,john.smith@example.com,US,01/08/2026,5400.00,3,paid,
+1005,Priya Nair,priya.nair@example.com,IN,2026-01-09,320.00,1,refunded,damaged item
+1006,Arun Das,arun.das@example.com,IN,2026-01-10,,2,paid,missing amount
+1007,Kavya Reddy,kavya.reddy@example.com,IN,2026-01-11,1899.00,1,paid,
+1008,Sanjay Menon,sanjay.menon@example.com,IN,2026-01-12,455.75,4,paid,
+1009,Nisha Patel, nisha.patel@example.com,IN,02/13/2026,7300.00,2,paid,
+1010,Vikram Rao,vikram.rao@example.com,IN,2026-01-14,1120.00,1,paid,
+1010,Vikram Rao,vikram.rao@example.com,IN,2026-01-14,1120.00,1,paid,
+1011,Deepa Krishnan,deepa.k@example.com, in ,2026-01-15,640.00,,paid,
+1012,Rahul Verma,rahul.verma@example.com,IN,2026-01-16,2199.00,2,shipped,
+1013,Anita Desai,anita.desai@example.com,IN,2026-01-17,375.25,1,paid,
+1014,Suresh Babu,suresh.babu@example.com,IN,2026-01-18,15000.00,5,paid,bulk order
+1015,Lakshmi Iyer,lakshmi.iyer@example.com,IN,03/19/2026,890.00,2,paid,
+1016,Manish Gupta,manish.gupta@example.com,IN,2026-01-20,1290.00,1,cancelled,customer request
+1017,Farah Khan,farah.khan@example.com,IN,2026-01-21,560.00,3,paid,
+1018,Rohit Shetty,rohit.shetty@example.com,IN,2026-01-22,4300.00,2,paid,
+1019,Tara Menon,tara.menon@example.com,India,2026-01-23,975.00,1,paid,
+1020,Gopal Krishna,gopal.k@example.com,IN,2026-01-24,85000.00,40,paid,large corporate order
+1021,Ishita Bose,ishita.bose@example.com,IN,2026-01-25,670.00,2,paid,
+1022,Ajay Pillai,ajay.pillai@example.com,IN,04/26/2026,1150.00,1,shipped,
+1023,Sneha Kulkarni,sneha.k@example.com,IN,2026-01-27,2330.00,3,paid,
+1024,Naveen Kumar,not-an-email,IN,2026-01-28,480.00,1,paid,bad email captured at checkout
+1025,Divya Ramesh,divya.ramesh@example.com,IN,2026-01-29,1999.00,1,paid,
+1026,Karthik S,karthik.s@example.com,IN,2026-01-30,760.00,,paid,
+1027,Anjali Nair,anjali.nair@example.com,IN,2026-01-31,-450.00,1,refunded,partial refund
+1028,Vivek Anand,vivek.anand@example.com,IN,2026-02-01,1340.00,2,paid,
+1029,Shalini Rao,shalini.rao@example.com,IN,2026-02-02,220.00,1,paid,
+1030,Imran Sheikh,imran.sheikh@example.com,IN,2026-02-03,5680.00,4,paid,
+1030,Imran Sheikh,imran.sheikh@example.com,IN,2026-02-03,5680.00,4,paid,
+1031,Preethi Vasu,preethi.vasu@example.com,IN,2026-02-04,910.00,2,paid,
+1032,Rajesh Khanna,rajesh.khanna@example.com,IN,2026-02-05,1475.00,1,shipped,
+1033,Neha Joshi,neha.joshi@example.com,IN,2026-02-06,6400.00,3,paid,
+1034,Sameer Ali,sameer.ali@example.com,IN,2026-02-07,,1,paid,
+1035,Geeta Sharma,geeta.sharma@example.com,IN,2026-02-08,530.00,2,paid,
+1036,Arvind Raj,arvind.raj@example.com,IN,2026-02-09,2075.00,1,paid,
+1037,Lata Mangeshkar,lata.m@example.com,IN,2026-02-10,1230.00,2,paid,
+1038,Balaji S,balaji.s@example.com,IN,2026-02-11,845.00,,paid,
+1039,Charu Sinha,charu.sinha@example.com,IN,2026-02-12,3990.00,2,paid,
+1040, Dinesh Kumar,dinesh.kumar@example.com,IN,2026-02-13,1670.00,1,paid,

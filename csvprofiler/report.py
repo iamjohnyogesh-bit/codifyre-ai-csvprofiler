@@ -91,9 +91,13 @@ h1 { font-size: 22px; margin: 0 0 4px; font-weight: 650; }
   padding: 22px; margin: 18px 0 22px; box-shadow: var(--shadow);
 }
 .score {
-  width: 108px; height: 108px; border-radius: 50%;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 112px; height: 112px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
   flex: 0 0 auto;
+}
+.score-inner {
+  width: 88px; height: 88px; border-radius: 50%; background: var(--panel);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
 }
 .score-num { font-size: 30px; font-weight: 700; line-height: 1; }
 .score-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 6px; }
@@ -321,11 +325,12 @@ def build_report(analysis: Analysis, generated_at: Optional[_dt.datetime] = None
         f"generated {_esc(stamp.strftime('%Y-%m-%d %H:%M'))}</p>"
         '<div class="hero">'
         f'<div class="score" style="background:conic-gradient({color} {score * 3.6:.1f}deg, var(--panel-2) 0);">'
+        '<div class="score-inner">'
         f'<div class="score-num" style="color:{color}">{score}</div>'
-        '<div class="score-label">health</div></div>'
+        '<div class="score-label">health</div></div></div>'
         '<div class="hero-body"><h2>Data quality</h2>'
         f'<div class="grade" style="margin-bottom:10px">Grade: <b style="color:{color}">{_esc(analysis.grade)}</b> '
-        "&middot; 100 minus points for each finding (high 10, medium 5, low 2)</div>"
+        "&middot; the score starts at 100 and loses 10 per high, 5 per medium and 2 per low finding</div>"
         '<div class="chips">'
         f'<div class="chip"><span class="dot" style="background:var(--high)"></span><b>{counts["high"]}</b> high</div>'
         f'<div class="chip"><span class="dot" style="background:var(--medium)"></span><b>{counts["medium"]}</b> medium</div>'
